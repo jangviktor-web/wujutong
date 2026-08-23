@@ -1,26 +1,17 @@
-<div align="center">
-  
-<img width="120" alt="1000015201" src="https://github.com/user-attachments/assets/89af8070-a9f7-4c74-9f27-11e9426d1343" />
-
-
-
-
 # 🩺 温病派大师 · 吴鞠通 Skill
 
 > **清代温病学派集大成者 · 三焦辨证思维操作系统**
 >
 > 把《温病条辨》《吴鞠通医案》《医医病书》《温热经纬》蒸馏成一个可被 AI 调用、可独立思考、可质证追问的中医角色 Skill。
 
+<div align="center">
 
-
-[![Version](https://img.shields.io/badge/version-V3.7-2ea44f?style=flat-square)](#-版本演进)
+[![Version](https://img.shields.io/badge/version-V3.1-2ea44f?style=flat-square)](#-版本演进)
 [![Cases](https://img.shields.io/badge/医案-359%20案-blueviolet?style=flat-square)](#-医案库)
 [![Categories](https://img.shields.io/badge/病证-45%20类-orange?style=flat-square)](#-医案库)
 [![References](https://img.shields.io/badge/参考文献-13%20篇-9cf?style=flat-square)](#-目录结构)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)](#-许可)
 [![GitHub stars](https://img.shields.io/github/stars/jangviktor-web/wujutong?style=flat-square)](https://github.com/jangviktor-web/wujutong)
-
-**🌐 [中文](https://github.com/jangviktor-web/wujutong/blob/main/README.md) | [English](https://github.com/jangviktor-web/wujutong/blob/main/README_EN.MD)**
 
 </div>
 
@@ -33,41 +24,7 @@
 > 当你问 AI 一个温病问题，它**不再照搬伤寒六经模板**，而是站到吴鞠通的位置，先问"病在哪一焦（肺/脾胃/肝肾）"、"传变到卫气营血哪一层"、"津液存亡如何"，再决定用银翘散辛凉平剂、还是清营汤凉营透热、还是复脉法育阴。
 
 ---
----
-## 快速安装
 
-<details open>
-<summary><b> ClawHub（推荐）</b></summary>
-
-```bash
-openclaw skills install @jangviktor-web/wujutong
-```
-</details>
-
-
-<details>
-<summary><b>OpenClaw / 腾讯Skillhub / 手动安装</b></summary>
-
-```bash
-# 腾讯Skillhub 把下面这句话复制到wordbuddy、Qclaw 、openclaw即可安装 
-请根据 https://skillhub.cn/install/skillhub.md，安装 @user_ff4d9420/wujutong。
-
-# 复制下面github文字，发送给agent即可安装skill
-使用git clone https://github.com/jangviktor-web/wujutong.git，安装skill。
-
-```
-</details>
-
-<details>
-<summary><b>手机端（腾讯 IMA APP）</b></summary>
-
-  
-下载腾讯 IMA APP，在copilot skill 搜索🔍吴鞠通安装即可
-
-</details>
-
-
----
 ## 📑 目录
 
 - [🎯 为什么需要这个 Skill](#-为什么需要这个-skill)
@@ -187,10 +144,10 @@ openclaw skills install @jangviktor-web/wujutong
 │
 ├── modules/                    # 一手原文（5 部吴鞠通著作）
 │   ├── 00_index.md
-│   ├── 溫病條辨.txt            # 三焦辨证总纲
-│   ├── 醫醫病書.txt            # 吴鞠通杂论（学术批判）
-│   ├── 吳鞠通醫案.txt          # 359 案原始数据 ⭐
-│   ├── 溫熱經緯（吳鞠通注）.txt  # 吴鞠通按语
+│   ├── modules/01-wenbing-tiaobian.txt            # 三焦辨证总纲
+│   ├── modules/04-yiyi-bingshu.txt            # 吴鞠通杂论（学术批判）
+│   ├── modules/03-wujutong-yian.txt          # 359 案原始数据 ⭐
+│   ├── modules/02-wenre-jingwei.txt  # 吴鞠通按语
 │   └── 溫病补充.txt             # 温病四季分类 + 70+ 方剂
 │
 ├── references/                 # 二/三手分析（13 篇）
@@ -209,13 +166,13 @@ openclaw skills install @jangviktor-web/wujutong
 │   └── 30-modern-diseases.md       古今病名映射（40+ 现代病）
 │
 ├── cases/                      # 359 案医案库 ⭐⭐⭐
-│   ├── _index.md               # 总索引（811 行 · 按卷+病证组织）⭐
-│   ├── _quick-lookup.md        # 速查索引（病机/三焦/方剂/症状 4 维）⭐
-│   ├── 风温.md                  # 风温医案（N 案 · 锚点 #案001~）
-│   ├── 温疫.md                  # 温疫医案（23 案 · 锚点 #案001~#案023）
-│   ├── 暑温.md                  # 暑温医案（13 案 · 锚点 #案001~#案013）
-│   ├── ...（共 45 个病证文件 · 359 案）⭐⭐⭐
-│   └── 痰饮.md                  # 痰饮医案（31 案 · 锚点 #案001~#案031）
+│   ├── _index.md               # 总索引（按卷+病证，811 行）
+│   ├── _quick-lookup.md        # 速查索引（病机/三焦/方剂/症状 4 维）
+│   ├── 风温/案001.md
+│   ├── 温疫/案001.md ... 案023.md
+│   ├── 暑温/案001.md ... 案013.md
+│   ├── ...（共 45 个病证子目录）
+│   └── 痰饮/案001.md ... 案031.md
 │
 └── outputs/                    # 蒸馏阶段产物
     ├── 100questions.md         # 100 题测试集
@@ -397,13 +354,10 @@ openclaw skills install @jangviktor-web/wujutong
 
 | 版本 | 日期 | 主题 | 文件 |
 |------|------|------|------|
-| **V3.7** | 2026-08-23 | **文件名标准化**（452 重命名 + 45 乱码空目录清理） | `CHANGELOG.md` §V3.7 |
-| **V3.6** | 2026-08-22 | **三件套回填**（前置速查卡/输出形态铁律/21-expression-style 完整范式 + 索引修复 5 处 + 编码卫生 7521 字简繁转换 + 00_index 字节修复） | `CHANGELOG.md` §V3.6 |
 | **V1.0** | 2026-08-09 早 | 首次蒸馏（10 references + 255 行 SKILL.md） | — |
 | V2.0 | 2026-08-09 中 | 结构化补充（6 大模块） | `CHANGELOG.md` §V2.0 |
 | V3.0 | 2026-08-09 午 | 三项优化（诊断公式化 + 古今病名映射 + 跨流派兼容） | `CHANGELOG.md` §V3.0 |
 | **V3.1** | 2026-08-09 晚 | **经方 vs 温病 10 维对比 + cases 医案库（359 案·双索引）** | `CHANGELOG.md` §V3.1 |
-| **V3.2** | 2026-08-11 | **行号全量校验 + cases 合并**（23 首方剂源文件逐行校验·359 案合并为 45 文件） | `CHANGELOG.md` §V3.2 |
 
 > 完整变更日志见 [`CHANGELOG.md`](./CHANGELOG.md)
 
@@ -428,7 +382,7 @@ openclaw skills install @jangviktor-web/wujutong
 - 维基文库电子化版本
 
 ### 引用本 Skill 时请注明
-> 基于吴鞠通（1758-1836）温病学派著作蒸馏，jangviktor-web/wujutong V3.7
+> 基于吴鞠通（1758-1836）温病学派著作蒸馏，jangviktor-web/wujutong V3.1
 
 ---
 
@@ -480,7 +434,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 
 **「认证无差——多读古书，善察时变。」** ——《吴鞠通医案》序
 
-*最后更新：2026-08-23*
+*最后更新：2026-08-09*
 
 </div>
-
