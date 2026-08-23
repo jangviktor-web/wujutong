@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Version](https://img.shields.io/badge/version-V3.1-2ea44f?style=flat-square)](#-版本演进)
+[![Version](https://img.shields.io/badge/version-V3.7-2ea44f?style=flat-square)](#-版本演进)
 [![Cases](https://img.shields.io/badge/医案-359%20案-blueviolet?style=flat-square)](#-医案库)
 [![Categories](https://img.shields.io/badge/病证-45%20类-orange?style=flat-square)](#-医案库)
 [![References](https://img.shields.io/badge/参考文献-13%20篇-9cf?style=flat-square)](#-目录结构)
@@ -358,6 +358,9 @@
 | V2.0 | 2026-08-09 中 | 结构化补充（6 大模块） | `CHANGELOG.md` §V2.0 |
 | V3.0 | 2026-08-09 午 | 三项优化（诊断公式化 + 古今病名映射 + 跨流派兼容） | `CHANGELOG.md` §V3.0 |
 | **V3.1** | 2026-08-09 晚 | **经方 vs 温病 10 维对比 + cases 医案库（359 案·双索引）** | `CHANGELOG.md` §V3.1 |
+| **V3.2** | 2026-08-11 | **行号全量校验 + cases 合并**（23 首方剂源文件逐行校验·359 案合并为 45 文件） | `CHANGELOG.md` §V3.2 |
+| **V3.6** | 2026-08-22 | **三件套回填 + 索引修复 + 编码卫生**（前置速查卡/输出形态铁律/21-expression-style 完整范式；5 处索引补录；7521 字简繁转换 + 00_index 字节级修复） | `CHANGELOG.md` §V3.6 |
+| **V3.7** | 2026-08-23 | **文件名标准化 V4.4c + 医案平铺合并**（452 个重命名；45 个 GBK 乱码空目录清理；45 病证目录合并为 45 平铺文件·359 案全保留；全库 0 死链） | `CHANGELOG.md` §V3.7 |
 
 > 完整变更日志见 [`CHANGELOG.md`](./CHANGELOG.md)
 
@@ -382,7 +385,7 @@
 - 维基文库电子化版本
 
 ### 引用本 Skill 时请注明
-> 基于吴鞠通（1758-1836）温病学派著作蒸馏，jangviktor-web/wujutong V3.1
+> 基于吴鞠通（1758-1836）温病学派著作蒸馏，jangviktor-web/wujutong V3.7
 
 ---
 
