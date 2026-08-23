@@ -12,10 +12,10 @@
 ### 🔧 变更
 
 1. **modules/ 5 个 txt 改名**（中文/繁体 → 英文 kebab-case）：
-   - 溫病條辨.txt → `01-wenbing-tiaobian.txt`
-   - 溫熱經緯（吳鞠通注）.txt → `02-wenre-jingwei.txt`
-   - 吳鞠通醫案.txt → `03-wujutong-yian.txt`
-   - 醫醫病書.txt → `04-yiyi-bingshu.txt`
+   - 温病条辨.txt → `01-wenbing-tiaobian.txt`
+   - 温热经纬（吴鞠通注）.txt → `02-wenre-jingwei.txt`
+   - 吴鞠通医案.txt → `03-wujutong-yian.txt`
+   - 医医病书.txt → `04-yiyi-bingshu.txt`
    - 温病补充.txt → `05-wenbing-buchong.txt`
 2. **cases/ 45 病证目录改名**（中文 → 拼音 kebab-case，如 风温→fengwen、痹→bi）+ **359 个医案文件改名**（案001.md → an-001.md）
 3. **cases/ 清理**：删除 45 个 GBK 编码历史遗留**空目录**（乱码目录名，无内容，索引未引用）
