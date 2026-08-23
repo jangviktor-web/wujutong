@@ -13,7 +13,7 @@
 
 
 
-[![Version](https://img.shields.io/badge/version-V3.2-2ea44f?style=flat-square)](#-版本演进)
+[![Version](https://img.shields.io/badge/version-V3.7-2ea44f?style=flat-square)](#-版本演进)
 [![Cases](https://img.shields.io/badge/医案-359%20案-blueviolet?style=flat-square)](#-医案库)
 [![Categories](https://img.shields.io/badge/病证-45%20类-orange?style=flat-square)](#-医案库)
 [![References](https://img.shields.io/badge/参考文献-13%20篇-9cf?style=flat-square)](#-目录结构)
@@ -397,6 +397,8 @@ openclaw skills install @jangviktor-web/wujutong
 
 | 版本 | 日期 | 主题 | 文件 |
 |------|------|------|------|
+| **V3.7** | 2026-08-23 | **文件名标准化**（452 重命名 + 45 乱码空目录清理） | `CHANGELOG.md` §V3.7 |
+| **V3.6** | 2026-08-22 | **三件套回填**（前置速查卡/输出形态铁律/21-expression-style 完整范式 + 索引修复 5 处 + 编码卫生 7521 字简繁转换 + 00_index 字节修复） | `CHANGELOG.md` §V3.6 |
 | **V1.0** | 2026-08-09 早 | 首次蒸馏（10 references + 255 行 SKILL.md） | — |
 | V2.0 | 2026-08-09 中 | 结构化补充（6 大模块） | `CHANGELOG.md` §V2.0 |
 | V3.0 | 2026-08-09 午 | 三项优化（诊断公式化 + 古今病名映射 + 跨流派兼容） | `CHANGELOG.md` §V3.0 |
@@ -426,7 +428,7 @@ openclaw skills install @jangviktor-web/wujutong
 - 维基文库电子化版本
 
 ### 引用本 Skill 时请注明
-> 基于吴鞠通（1758-1836）温病学派著作蒸馏，jangviktor-web/wujutong V3.2
+> 基于吴鞠通（1758-1836）温病学派著作蒸馏，jangviktor-web/wujutong V3.7
 
 ---
 
@@ -478,7 +480,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 
 **「认证无差——多读古书，善察时变。」** ——《吴鞠通医案》序
 
-*最后更新：2026-08-11*
+*最后更新：2026-08-23*
 
 </div>
 
